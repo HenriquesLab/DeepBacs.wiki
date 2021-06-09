@@ -8,8 +8,8 @@ We are always happy for new ideas and examples. Please feel free to contact us i
 ***
 <u>List of tasks:<u>
 
-* Image segmentation
-* Object detection
-* Denoising
-* Artificial labeling
-* Super-resolution prediction
+* [Segmentation](https://github.com/HenriquesLab/DeepBugs/wiki/Segmentation)
+* [Object detection](https://github.com/HenriquesLab/DeepBugs/wiki/Object-Detection)
+* [Denoising](https://github.com/HenriquesLab/DeepBugs/wiki/Denoising)
+* [Artificial labeling](https://github.com/HenriquesLab/DeepBugs/wiki/Artificial-Labeling)
+* [Prediction of super-resolution images](https://github.com/HenriquesLab/DeepBugs/wiki/Super-resolution-prediction)
