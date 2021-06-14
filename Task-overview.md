@@ -1,4 +1,4 @@
-### Here's a short overview over the different image analysis tasks that we showcase in DeepBugs.
+<u><b> Here's a short overview over the different image analysis tasks that we showcase in DeepBugs. <u><b>
 
 We are always happy for new ideas and examples. Please feel free to contact us if you want to contribute data and models or want to discuss any useful applications of DL for microbiology!
 
