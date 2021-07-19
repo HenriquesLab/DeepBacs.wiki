@@ -5,9 +5,9 @@ However, microbial datasets are very diverse and thus often require separate mod
 
 | Organism | Image type | Link to training and test dataset | Associated publication | Comments |
 |:-:|:-:|:-:|:-:|:-:|
-|_S. aureus_ | Brightfield and Fluorescence | [Zenodo_link_S.aureus] | unpublished |
-| _E. coli_ | Brightfield | [Zenodo_link_E.coli_BF] | unpublished | 
-| _B. subtilis_ | Fluorescence | [Zenodo_link_B.subtilis] | [Link_FtsZ_treadmilling]|
+|_S. aureus_ | Brightfield and Fluorescence | [here][Zenodo_link_S.aureus] | unpublished |
+| _E. coli_ | Brightfield | [here][Zenodo_link_E.coli_BF] | unpublished | 
+| _B. subtilis_ | Fluorescence | [here][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling]|
 
 Things to add:
 
@@ -16,7 +16,7 @@ Things to add:
 * Include dataset description and example images
 * Add link to the Zenodo datasets
 
-[Zenodo_link_S.aureus]: coming soon
-[Zenodo_link_E.coli_BF]: coming soon
-[Zenodo_link_B.subtilis]: coming soon
+[Zenodo_link_S.aureus]: https://zenodo.org/
+[Zenodo_link_E.coli_BF]: https://zenodo.org/
+[Zenodo_link_B.subtilis]: https://zenodo.org/
 [Link_FtsZ_treadmilling]: https://www.nature.com/articles/s41467-021-22526-0
