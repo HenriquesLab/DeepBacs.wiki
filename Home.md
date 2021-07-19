@@ -6,8 +6,9 @@
 Deep learning is an amazing technology that has proven to possess great potential for bioimage analysis.
 Yet, bacteriologists make only limited use of this technology. To change this, we created several datasets of bacterial bioimages and used DL for different image analysis tasks.
 
-Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki) platform, as it provides simple access to different DL networks and gives you free GPU computing power!
+Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki) platform, as it provides simple access to different DL networks and gives you free GPU computing power! For this it employs the [Google Colab](https://colab.research.google.com) platform.
 
+<img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Figure_1_DeepBugs.png" width="864" height="458">
 
 ## Notebooks used in our work:
 
@@ -21,6 +22,7 @@ Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCo
 | SplineDist | [here][SplineDist_link] | Instance segmentation | Coming soon! | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/SplineDist_2D_ZeroCostDL4Mic.ipynb) |
 | Noise2Void (2D) | [here][N2V_arXiv_link] | Denoising | [here][Noise2Void2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_2D_ZeroCostDL4Mic.ipynb) |
 | CARE (2D) | [here][CARE_NatMethods_link] | Denoising | [here][CARE2DZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| Label-free prediction (fnet) 2D| [here][fnet_NMeth_link] | Artificial labelling | [here][fnetZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_2D_ZeroCostDL4Mic.ipynb) |
 | pix2pix | [here][Pix2pix_paper]  | Paired Image-to-Image Translation | [here][pix2pixZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/pix2pix_ZeroCostDL4Mic.ipynb) |
 | YOLOv2 | [here][Yolo_paper] | Object detection (bounding boxes) | [here][Yolov2ZenodoLink] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/YOLOv2_ZeroCostDL4Mic.ipynb) |
 
@@ -61,16 +63,11 @@ Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCo
   [CARE_NatMethods_link]: https://www.nature.com/articles/s41592-018-0216-7
   [CARE_Github_link]: https://github.com/csbdeep/csbdeep
   [Stardist_Fiji]: https://imagej.net/StarDist
-  [3D_UNET_paper]: https://arxiv.org/pdf/1606.06650
   [Pix2pix_paper]: https://arxiv.org/abs/1611.07004
-  [CycleGAN_paper]: https://arxiv.org/abs/1703.10593
   [Yolo_paper]: https://ieeexplore.ieee.org/document/8100173
   [Augmentor_paper]: https://academic.oup.com/bioinformatics/article-abstract/35/21/4522/5466454?redirectedFrom=fulltext
-  [DenoiSeg_paper]: https://arxiv.org/abs/2005.02987
-  [DIJlink]: https://www.biorxiv.org/content/10.1101/799270v2
-  [3DRCANlink]: https://www.biorxiv.org/content/10.1101/2020.08.27.270439v1.full
-  [Cellpose_NMeth_link]: https://www.nature.com/articles/s41592-020-01018-x
-  [DecoNoising_link]: https://arxiv.org/abs/2008.08414
+
+
 
   [TrainingData_Link]: https://drive.google.com/drive/folders/1Q_y-Ggrv9N_8_0jX-41LUw4wqEE1a8XY?usp=sharing
   [NetworkTasksFigure]: https://github.com/HenriquesLab/ZeroCostDL4Mic/blob/master/Wiki_files/Representative_dataset.png
@@ -78,9 +75,7 @@ Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCo
   [StardistZenodoLink]: https://zenodo.org/record/3715492#.XnMhuXUzY5l
   [Stardist3Dgithub]: https://github.com/mpicbg-csbd/stardist/releases/download/0.3.0/demo3D.zip
   [Noise2Void2DZenodoLink]: https://zenodo.org/record/3713315#.XnEC6i2cZQI
-  [Noise2Void3DZenodoLink]: https://zenodo.org/record/3713326#.XnEJjy2cZQI
   [CARE2DZenodoLink]: https://zenodo.org/record/3713330#.XnEJoi2cZQI
-  [CARE3DZenodoLink]: https://zenodo.org/record/3713337#.XnEJui2cZQI
   [fnetZenodoLink]: https://zenodo.org/record/3748967#.XpRQgy-ZNQI
   [UnetISBILink]: http://brainiac2.mit.edu/isbi_challenge/home
   [DeepSTORMZenodoLink]: https://zenodo.org/record/3959089#.Xxrko2MzaV4
