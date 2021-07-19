@@ -3,8 +3,9 @@
 
 **Our mision:**
 
-Deep learning is an amazing technology that has proven to possess great potential for bioimage analysis.
-Yet, bacteriologists make only limited use of this technology. To change this, we created several datasets of bacterial bioimages and used DL for different image analysis tasks.
+Deep learning is getting more and more popular in the field of bioimage analysis.
+Yet, bacteriologists make only limited use of this technology, although there is great potential.
+To leverage the use of DL in microbiology, we created several datasets of bacterial bioimages and tested DL networks for different image analysis tasks.
 
 Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki) platform, as it provides simple access to different DL networks and gives you free GPU computing power! For this it employs the [Google Colab](https://colab.research.google.com) platform.
 
