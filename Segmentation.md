@@ -3,10 +3,11 @@
 Segmentation is an important task in most image analysis pipelines. 
 Typically, segmentation extracts single-cell instances from images containing many bacterial cells and uses these instances to measure parameters such as cell size, shape or fluorescence intensity. Segmentation can be achieved either manually (very tedious work), using algorithms based on thresholding and cell separation, classical machine learning (i.e. training a classifier in [ilastik](https://www.nature.com/articles/s41592-019-0582-9)) or deep learning approaches.
 <br><br>
-As microbial datasets are very diverse, they often require a separate image analysis pipeline, classifier or model for a specific condition (strain, growth condition, microscopy technique). In DeepBugs, we provide the following datasets:
+As microbial datasets are very diverse, they often require a separate image analysis pipeline, classifier or model for a specific condition (strain, growth condition, microscopy technique). **In DeepBugs, we provide the following datasets:**
+<br>
 
-| Organism | Image type | Link to training and test dataset | Associated publication | Comments |
-|:-:|:-:|:-:|:-:|:-:|
+| Organism | Image type | Link to training and test dataset | Associated publication | 
+|:-:|:-:|:-:|:-:|
 |_S. aureus_ | Brightfield and Fluorescence | [here][Zenodo_link_S.aureus] | unpublished |
 | _E. coli_ | Brightfield | [here][Zenodo_link_E.coli_BF] | unpublished | 
 | _B. subtilis_ | Fluorescence | [here][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling]|
