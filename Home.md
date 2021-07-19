@@ -13,7 +13,7 @@ Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCo
 
 ## Notebooks used in our work:
 
-(notebooks are implementations provided by the ZeroCostDL4Mic platform. Further documentation can be found on the [ZeroCostDL4Mic wiki](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki))
+All notebooks are implementations provided by the ZeroCostDL4Mic platform. Further documentation can be found on the [ZeroCostDL4Mic wiki](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki))
 
 
 | Network | Paper(s) | Task | Link to example training and test dataset | Direct link to notebook in Colab |
