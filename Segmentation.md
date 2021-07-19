@@ -16,7 +16,7 @@ Things to add:
 * Include dataset description and example images
 * Add link to the Zenodo datasets
 
-[Zenodo_link_S.aureus:
+[Zenodo_link_S.aureus]:
 [Zenodo_link_E.coli_BF]: 
 [Zenodo_link_B.subtilis]:
 [Link_FtsZ_treadmilling]: https://www.nature.com/articles/s41467-021-22526-0
