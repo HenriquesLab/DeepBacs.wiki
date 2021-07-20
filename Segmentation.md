@@ -1,7 +1,7 @@
 # Segmentation using DL approaches
 
 Segmentation is an important task in most image analysis pipelines. 
-Typically, segmentation extracts single-cell instances from images containing many bacterial cells and uses these instances to measure parameters such as cell size, shape or fluorescence intensity. Segmentation can be achieved either manually (very tedious work), using algorithms based on thresholding and cell separation, classical machine learning (i.e. training a classifier in [ilastik](https://www.nature.com/articles/s41592-019-0582-9)) or deep learning approaches.
+Typically, segmentation extracts single-cell instances from images containing many bacterial cells. Ideally, every instance is a single cell, and the outlines are then used to measure parameters such as cell size, shape or fluorescence intensity. Segmentation can be achieved either manually (very tedious work), using algorithms based on thresholding and cell separation, classical machine learning (i.e. training a classifier in [ilastik](https://www.nature.com/articles/s41592-019-0582-9)) or deep learning approaches.
 <br><br>
 As microbial datasets are very diverse, they often require a separate image analysis pipeline, classifier or model for a specific condition (strain, growth condition, microscopy technique). **In DeepBugs, we provide the following datasets:**
 <br>
@@ -60,7 +60,8 @@ To create the training dataset, 10 frames were extracted from each time-lapse ap
 | pix2pix | [here][Pix2pix_paper]  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/pix2pix_ZeroCostDL4Mic.ipynb) |
 | SplineDist | [here][SplineDist_link] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/SplineDist_2D_ZeroCostDL4Mic.ipynb) |
 
-Note that CARE and pix2pix were not designed for the segmentation task. However, network outputs can be segmented using further image postprocessing (thresholding, particle detection).<br>
+Note that CARE and pix2pix were not designed for the segmentation task. However, network outputs can be segmented using further image postprocessing (thresholding, particle detection, etc.).
+<br><br>
 **For further documentation, visit the [ZeroCostDL4Mic wiki page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki).**
 
   [Unet_arXiv_link]: https://arxiv.org/abs/1505.04597
