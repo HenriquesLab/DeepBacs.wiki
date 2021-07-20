@@ -1,15 +1,17 @@
 # DeepBugs 
-## Analyzing bacterial bioimages with deep learning using open-source tools
+## Analyzing bacterial bioimages with open-source deep learning approaches
 
-**Our mision:**
-
-Deep learning is getting more and more popular in the field of bioimage analysis.
+**Deep learning** is a powerful tool in many areas. In the last years, it also gained large popularity in the field of bioimage analysis.
 Yet, bacteriologists make only limited use of this technology, although there is great potential.
+<br> <br>
 To leverage the use of DL in microbiology, we created several datasets of bacterial bioimages and tested DL networks for different image analysis tasks.
 
 Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki) platform, as it provides simple access to different DL networks and gives you free GPU computing power! For this it employs the [Google Colab](https://colab.research.google.com) platform.
-
+<br><br>
+### Here's an overview on the tasks that we perform using open-source DL approaches:
 <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Figure_1_DeepBugs.png" width="864" height="458">
+<br> Scale is 2 µm
+<br>
 
 ## Notebooks used in our work:
 
