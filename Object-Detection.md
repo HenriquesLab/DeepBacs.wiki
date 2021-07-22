@@ -40,8 +40,8 @@ While the first option does not require any installation, LabelImg has to be ins
 <br><br>
 <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Object_detection_cell_cycle.png" width="600">
 
-<br> The **example dataset** can be found here: 
-<br> The **pretrained model** can be found here:
+* The **example dataset** can be found here: 
+* The **pretrained model** can be found here:
 
 ### Antibiotic phenotyping
 
@@ -55,8 +55,8 @@ Training images were annotated using [LabelImg](https://github.com/tzutalin/labe
 <br>
 <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Examples_Object_Detection_Phenotyping_small.png" width="600">
 
-<br> The **example dataset** can be found here: 
-<br> The **pretrained model** can be found here:
+* The **example dataset** can be found here: 
+* The **pretrained model** can be found here:
 
 ## Training YOLOv2 in google colab
 
