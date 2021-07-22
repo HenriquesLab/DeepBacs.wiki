@@ -18,7 +18,7 @@ Our YOLOv2 notebook is based on the following paper:
 ## General tipps for data annotation
 
 There are many tools available to annotate data for object detection. One important thing is to choose the tool that allows you to export the annotations in the format required for the DL network to be used. The YOLOv2 implementation in the ZeroCostDL4Mic platform requires the PASCAL VOC format. In our work, we used two different tools:
-* The online annotation tool [makesense.ai](https://www.makesense.ai/) from Piotr Skalski (see also his [github repository](https://github.com/SkalskiP/make-sense)
+* The online annotation tool [makesense.ai](https://www.makesense.ai/) from Piotr Skalski (see also his [github repository](https://github.com/SkalskiP/make-sense))
 * The python-based annotation tool [LabelImg](https://github.com/tzutalin/labelImg) from Tzu Ta Lin
 
 While the first option does not require any installation, LabelImg has to be installed via a Python distribution (i.e. [Anaconda](https://www.anaconda.com/)).
