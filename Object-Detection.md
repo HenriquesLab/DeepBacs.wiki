@@ -28,12 +28,29 @@ While the first option does not require any installation, LabelImg has to be ins
 
 **We employ object detection for two purposes:**
 * Detect and classify cells according to their growth stage (non-dividing, dividing and microcolonies)
-* Antibiotic profiling (classifying cells treated with specific antibiotics)
+* Antibiotic phenotyping (classifying cells treated with specific antibiotics)
 
 ### Growth stage classification
 
 **Sample preparation**
 <br> _E. coli_ MG1655 cultures were grown in LB Miller at 37°C and 220 rpm overnight. Working cultures were inoculated 1:200 and grown at 23°C and 220 rpm to OD600 ~ 0.5 – 0.8. For time lapse imaging, cells were immobilized under agarose pads prepared using microarray slides (VWR, catalogue number 732-4826) as described in [de Jong et al., 2011][link_agarose_pads]. Brightfield time series (1 frame/min, 80 min total length) of 10 regions of interest were recorded with an Andor iXon Ultra 897 EMCCD camera (Oxford instruments) attached to a Nikon Eclipse Ti inverted microscope (Nikon Instruments) bearing a motorized XY-stage (Märzhäuser) and an APO TIRF 1.49NA 100x oil objective (Nikon Instruments).
+
+**Annotation and network training**
+<br> To train and evaluate the YOLOv2 model, we manually annotated brightfield images using [LabelImg](https://github.com/tzutalin/labelImg). The network was then trained using the ZeroCostDL4Mic YOLOv2 implementation.
+<br><br>
+<img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Object_detection_cell_cycle.png" width="600">
+
+### Antibiotic phenotyping
+
+**Sample preparation**
+<br> _E. coli strain NO34_ (kind gift from Zemer Getai, [Ouzounov et al., 2016](https://doi.org/10.1016/j.bpj.2016.07.017)) was grown in LB at 32°C shaking at 220 rpm overnight. Working cultures were inoculated 1:200 in fresh LB and grown to mid-exponential phase and antibiotics were added at different concentrations and durations (see manuscript SI). Antibiotic stock solutions were prepared freshly 5-10 min before use. Cells were fixed using a mixture of 2% formaldehyde and 0.1% glutaraldehyde, quenched using 0.1% sodium borohydrate (w/v) in PBS for 3 min and immobilized on PLL-coated chamberslides (see [Spahn et al., 2018](https://www.nature.com/articles/s41598-018-33052-3) for details). Nucleoids were stained using 300 nM DAPI for 15 min. After 3 washes with PBS, 100 nM Nile Red in PBS was added to the chambers and confocal images were recorded with a commercial LSM710 microscope (Zeiss, Germany) bearing a Plan-Apo 63x oil objective (1.4 NA) and using 405 nm (DAPI) and 543 nm (Nile Red) laser excitation in sequential mode. Images (800 x 800 px²) were recorded with a pixel size of 84 nm, 16-bit image depth, 16.2 µs pixel dwell time, 2x line averaging and 1 AU pinhole size.
+
+**Annotation and network training**
+Training images were annotated using [LabelImg](https://github.com/tzutalin/labelImg) or [makesense.ai](https://www.makesense.ai/). In addition to the antibiotic treatments, we added two further classes:<br>
+* Oblique cells (partially attached cells that go out of focus)
+* Membrane vesicles
+<br>
+<img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Examples_Object_Detection_Phenotyping_small.png" width="600">
 
 
 [link_agarose_pads]: https://dx.doi.org/10.3791/3145
