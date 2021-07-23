@@ -1,6 +1,6 @@
 # Artificial labeling
 
-In **artificial labeling** or **label-free prediction**, a neural network is used to predict pseudo-fluorescent images from bright field images. The network is trained with paired image data, consisting of a brigh light images (typically 3D data) and corresponding fluorescence images. After training (if successful), the network is able to predict fluorescence signal from the input bright field images. The advantages are obvious:
+In **artificial labeling** or **label-free prediction**, a neural network is used to predict pseudo-fluorescent images from bright field images. The network is trained with paired image data, consisting of a brigh light images (typically 3D data) and corresponding fluorescence images. After training (if successful), the network is able to predict fluorescence signal from the input bright field images. **The advantages are quite obvious:**
 
 * very gentle to the sample (no laser excitation required)
 * improved multiplexing capabilities (the bright field image is the same, no matter what is stained; so different networks can be trained and used to predict the fluorescence image of several targets)
@@ -16,7 +16,7 @@ We use 2D implementations of [fnet](https://www.nature.com/articles/s41592-018-0
 
 ## Important disclaimer
 
-Here are the links to the original articles/repositories of the networks we employ for denoising:
+Here are the links to the original articles/repositories of the networks we employ for artifical labeling:
 
 **CARE:**
 
@@ -33,6 +33,7 @@ Here are the links to the original articles/repositories of the networks we empl
 **Please also cite these original papers when using U-Net with our notebook.**
 
 # Datasets
+### Artificial labeling of membranes in E. coli cells
 
 Artificial labeling was used to predict Nile Red fluorescence signal in _E. coli_ brightfield images on different scales.
 * Diffraction limited images with 158 and 106 nm pixel size
