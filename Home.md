@@ -3,14 +3,32 @@
 
 **Deep learning** is a powerful tool in many areas. In the last years, it also gained large popularity in the field of bioimage analysis.
 Yet, bacteriologists make only limited use of this technology, although there is great potential.
-<br> <br>
+
+<br>
+
 To leverage the use of DL in microbiology, we created several datasets of bacterial bioimages and tested DL networks for different image analysis tasks.
 
 Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki) platform, as it provides simple access to different DL networks and gives you free GPU computing power! For this it employs the [Google Colab](https://colab.research.google.com) platform.
-<br><br>
+<br>
+
 ### Here's an overview on the tasks that we perform using open-source DL approaches:
-<img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Figure_1_DeepBugs.png" width="864" height="458">
-<br> Scale is 2 µm
+<p align="center">
+  <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Figure_1_DeepBugs.png" width="700">
+</p>
+
+_Scale bars are 2 µm_
+
+**We are always happy for new ideas and examples. Please feel free to contact us if you want to contribute data and models or want to discuss any useful applications of DL for microbiology!**
+
+***
+<u>List of tasks with links to the respective pages:<u>
+
+* [Segmentation](https://github.com/HenriquesLab/DeepBugs/wiki/Segmentation)
+* [Object detection](https://github.com/HenriquesLab/DeepBugs/wiki/Object-Detection)
+* [Denoising](https://github.com/HenriquesLab/DeepBugs/wiki/Denoising)
+* [Artificial labeling](https://github.com/HenriquesLab/DeepBugs/wiki/Artificial-Labeling)
+* [Prediction of super-resolution images](https://github.com/HenriquesLab/DeepBugs/wiki/Super-resolution-prediction)
+
 <br>
 
 ## Notebooks used in our work:
@@ -35,7 +53,6 @@ All notebooks are implementations provided by the ZeroCostDL4Mic platform. Furth
 |:-:|:-:|:-:|:-:|:-:|
 | Augmentor | [here][Augmentor_paper] | Image augmentation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Augmentor_ZeroCostDL4Mic.ipynb) |
 | Quality Control | Available soon | Error mapping and quality metrics estimation | None | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Tools/Quality_Control_ZeroCostDL4Mic.ipynb) |
-
 
 
 # Contributors
