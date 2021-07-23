@@ -1,7 +1,5 @@
 **Home**
 
-[Start page](https://github.com/HenriquesLab/DeepBugs/wiki)
-
 * [Segmentation](https://github.com/HenriquesLab/DeepBugs/wiki/Segmentation)
 * [Object detection](https://github.com/HenriquesLab/DeepBugs/wiki/Object-Detection)
 * [Denoising](https://github.com/HenriquesLab/DeepBugs/wiki/Denoising)
