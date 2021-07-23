@@ -48,9 +48,11 @@ Cells were imaged at 1 frame/second with continuous exposure for 2 minutes at 1-
 
 **Network training:**
 
-As Noise2Void can be used on the image to be denoised itself, we used the first frame of 3 VerCINI time series for training.
+As Noise2Void can be used on the image to be denoised itself, we used the first image frame of the time series we aimed to denoise.
 
-** ADD EXAMPLE IMAGE HERE**
+<p align="center">
+  <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Example_B.subtilis_VerCINI.png" width="800">
+</p>
 
 * The **training dataset** can be found here: 
 * The **pretrained model** can be found here:
