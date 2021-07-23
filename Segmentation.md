@@ -2,21 +2,87 @@
 
 Segmentation is an important task in most image analysis pipelines. 
 Typically, segmentation extracts single-cell instances from images containing many bacterial cells. Ideally, every instance is a single cell, and the outlines are then used to measure parameters such as cell size, shape or fluorescence intensity. Segmentation can be achieved either manually (very tedious work), using algorithms based on thresholding and cell separation, classical machine learning (i.e. training a classifier in [ilastik](https://www.nature.com/articles/s41592-019-0582-9)) or deep learning approaches.
-<br><br>
-As microbial datasets are very diverse, they often require a separate image analysis pipeline, classifier or model for a specific condition (strain, growth condition, microscopy technique). **In DeepBugs, we provide the following datasets:**
 <br>
+As microbial datasets are very diverse, they often require a separate image analysis pipeline, classifier or model for a specific condition (strain, growth condition, microscopy technique). 
+<br><br>**In DeepBugs, we provide the following datasets:**
+<br><br>
 
 | Organism | Image type | Link to training and test dataset | Associated publication | 
 |:-:|:-:|:-:|:-:|
 |_S. aureus_ | Brightfield and Fluorescence | [here][Zenodo_link_S.aureus] | unpublished |
 | _E. coli_ | Brightfield | [here][Zenodo_link_E.coli_BF] | unpublished | 
-| _B. subtilis_ | Fluorescence | [here][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling]|
+| _B. subtilis_ | Fluorescence | [here][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling] |
+| **Mixed dataset** | Fluorescence and brightfield | [here][Zenodo_link_B.subtilis] | unpublished and [here][Link_FtsZ_treadmilling] |
 
 <br>
 
-### _S. aureus_ dataset ###
+## Important disclaimer
 
-The _S. aureus_ data provided here consists of two datasets:<br>
+For segmentation, we made use of various DL networks. Here's a list of the original articles/repositories.
+
+**U-Net:**
+
+- [**U-Net: Convolutional Networks for Biomedical Image Segmentation** by *Olaf Ronneberger, Philipp Fischer and Thomas Brox*](https://arxiv.org/abs/1505.04597)
+- [**U-Net: deep learning for cell counting, detection, and morphometry** by *Thorsten Falk et al.*](https://www.nature.com/articles/s41592-018-0261-2)
+
+U-Net original code and documentation is freely available in [github](https://github.com/zhixuhao/unet) 
+
+<br>
+
+**StarDist:**
+
+- [**Cell Detection with Star-convex Polygons** by *Uwe Schmidt et al.*](https://arxiv.org/abs/1806.03535)
+- [**Star-convex Polyhedra for 3D Object Detection and Segmentation in Microscopy** by *Martin Weigert et al.*](https://arxiv.org/abs/1908.03636)
+
+StarDist original code and documentation are freely available in [GitHub](https://github.com/mpicbg-csbd/stardist)
+
+<br>
+
+**SplineDist:**
+
+- [**SplineDist: Automated Cell Segmentation With Spline Curves** by *Soham Mandal and Virginie Uhlmann*](https://www.biorxiv.org/content/10.1101/2020.10.27.357640v2)
+
+SplineDist original code is freely available in [GitHub](https://github.com/uhlmanngroup/splinedist)
+
+<br>
+
+**CARE:**
+
+- [**Content-aware image restoration: pushing the limits of fluorescence microscopy** by *Martin Weigert et al.*](https://www.nature.com/articles/s41592-018-0216-7)
+
+CARE original code and documentation is freely available in [GitHub](https://github.com/csbdeep/csbdeep)
+
+<br>
+
+**pix2pix:**
+
+- [**Image-to-Image Translation with Conditional Adversarial Networks** by *Philip Isola et al.*](https://arxiv.org/abs/1611.07004)
+
+The source code of the PyTorch implementation of pix2pix is freely available in [GitHib](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix)
+
+**Please also cite these original papers when using U-Net with our notebook.**
+
+# Preparation of data for segmentation task
+
+The networks we tested on our example datasets use **supervised learning**. Thus, paired images are required to train the networks.
+Input image format ground-truth data varies depending on the network used. 
+
+- **U-Net/CARE:** TIFF format; binary segmentation masks as ground truth
+- **StarDist/SplineDist:** TIFF format; instance-labeled mask images as ground truth
+- **pix2pix:** PNG format; ground truth can be anything, but binary mask images worked best for us
+
+_Note that this is true for the implementations that we use, but might be different for newer versions or other implementations._
+<br>
+
+Instance-labeled mask images can be created using [Fiji](https://fiji.sc/). This requires the segmented single-cell instances being present as ROIs in the ROI Manager. When e.g. annotating images manually using the "Custom ROI" tool, the selection can be added to the ROI Manager pressing "CNTR + t" or by pressing the "Add" button in the ROI Manager. When all ROIs are drawn, a ROI map can be created using the [LOCI plugin](https://eliceirilab.org/software/fiji-plugins/) (it can be downloaded via its Fiji download site). For this, call the "ROI Map" function via the command line, which creates an image with a unique gray value for each ROI. This is required by the networks to detect the single cell instances and map it to the input image.
+
+
+# Datasets
+
+## _S. aureus_ dataset ##
+
+**The _S. aureus_ data provided here consists of two datasets and was provided by Pedro Pereira and Mariana Pinho.**
+
 (1) Paired DIC images and segmentation mask<br>
 (2) Paired fluorescence membrane images and segmentation mask
 
@@ -26,18 +92,43 @@ For S. aureus time-lapse experiments overnight cultures of S. aureus strain JE2 
 To generate the training dataset for [StarDist][StarDist_link] segmentation, individual channels were separated and preprocessed using [Fiji](https://www.nature.com/articles/nmeth.2019). Nile Red fluorescence images were manually annotated using ellipsoid selections to approximate the S. aureus cell shape. Resulting ROIs were used to generate the required ROI map images (using the “ROI map” command included in the Fiji plugin [LOCI](https://imagej.net/imagej-wiki-static/LOCI)) in which each individual cell is represented by an area with a unique integer value. Training images (512 x 512 px²) were further split into 256 x 256 px² images, resulting in 28 training images pairs. 5 full field-of-view test image pairs were provided for model quality control.
 For segmentation of _S. aureus_ bright field images (corresponding to the Nile Red fluorescence images) were paired with the ROI masks created for fluorescence image segmentation. 
 
-**add the example data image here**
+<br>
+
+**Here are examples for the matched brightlight and corresponding mask images:**
+
+<p align="center">
+  <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/S.aureus_BL.png" width=500">
+</p>
 
 <br>
 
-### _E. coli_ dataset ###
+**And here for the matched Nile Red fluorescence and corresponding mask images:**
 
-The _E. coli_ dataset provided here consists of paired brightfield images and segmentation masks.
+<p align="center">
+  <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/S.aureus_NR.png" width=500">
+</p>
+
+<br>
+
+## _E. coli_ dataset ##
+
+**The _E. coli_ dataset consists of paired brightfield images and segmentation masks.**
 
 **Data acquisition and preparation:**
 _E. coli_ MG1655 cultures were grown in LB Miller at 37°C and 220 rpm overnight. Working cultures were inoculated 1:200 and grown at 23°C and 220 rpm to OD<sub>600</sub> ~ 0.5 – 0.8. For time lapse imaging, cells were immobilized under agarose pads prepared using microarray slides (VWR, [catalogue number 732-4826](https://de.vwr.com/store/product?keyword=732-4826)) as described in [de Jong et al., 2011][link_agarose_pads]. Brightfield time series (1 frame/min, 80 min total length) of 10 regions of interest were recorded with an Andor iXon Ultra 897 EMCCD camera (Oxford instruments) attached to a Nikon Eclipse Ti inverted microscope (Nikon Instruments) bearing a motorized XY-stage (Märzhäuser) and an APO TIRF 1.49NA 100x oil objective (Nikon Instruments). To generate the segmentation training data, 19 individual frames from different regions of interest were rescaled using Fiji (2x scaling without interpolation) to allow for betterer annotation. Resulting images were annotated manually using the freehand selection ROI tool in Fiji. For quality control, a test dataset of 15 frames was generated similarly. Contrast was enhanced in Fiji and images were either converted into 8-bit TIFF ([CARE][CARE_link], [U-Net][U-Net_link], [StarDist][StarDist_link]) or PNG format ([pix2pix][pix2pix_link]). 
-<br><br>
-### _B. subtilis_ dataset ###
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Segmentation_E.coli_large_FoV.png" width=600">
+</p>
+
+<br>
+<br>
+
+## _B. subtilis_ dataset ##
+
+**The _E. coli_ dataset consists of paired brightfield images and segmentation masks and was provided by Mia Conduit and Séamus Holden.**
 
 _B. subtilis_ cells expressing FtsZ-GFP were prepared as described in [Whitley et al., 2021][Link_FtsZ_treadmilling] (strain SH130, PY79 _Δhag ftsZ::ftsZ-gfp-cam_). Strains were taken from glycerol stocks kept at -80°C and streaked onto nutrient agar (NA) plates containing 5µg/ml chloramphenicol then grown overnight at 37°C. Liquid cultures were started by inoculating time-lapse medium (TLM) ([de Jong et al., 2011][link_agarose_pads]) with a single colony and growing overnight at 30°C with 200 rpm agitation. The following morning, cultures were diluted into chemically defined medium (CDM) containing 5µg/ml chloramphenicol to OD600  0.1, and grown at 30°C until the required optical density was achieved.
 All imaging was done on a custom-built, 100X inverted microscope. A 100x TIRF objective (Nikon CFI Apochromat TIRF 100XC Oil), a 200mm tube lens (Thorlabs TTL200) and Prime BSI sCMOS camera (Teledyne Photometrics) were used achieving an imaging pixel size of 65nm/pixel. Cells were illuminated with a 488 nm laser (Obis) and imaged using a custom ring-TIRF module operated in ring-HiLO ([Ellefsen et al., 2015](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136055)). A pair of galvanometer mirrors (Thorlabs) spinning at 200Hz provides uniform, high SNR illumination ([Whitley et al., 2021][Link_FtsZ_treadmilling]).
@@ -46,6 +137,13 @@ Slides were prepared as described previously. Molten 2% agarose made with CDM wa
 Time-lapse images were then taken in TIRF using a custom built 100x inverted microscope.  Images were taken at 1 second exposure, 1 frame/minute at 1-8 W/cm2 (Whitley et al., 2021). Videos were denoised using ImageJ plugin PureDenoise ([Luisier et al., 2009](https://ieeexplore.ieee.org/document/5193046), [group page link](http://bigwww.epfl.ch/algorithms/denoise/)) then lateral drift was corrected using StackReg ([Thévenaz et al., 1998](https://ieeexplore.ieee.org/document/650848)).
 To create the training dataset, 10 frames were extracted from each time-lapse approximately 10 frames apart. This was to ensure sufficient difference between the images used for training. Ground truth segmentation maps were generated by manual annotation of cells in each frame using the Fiji/ImageJ [LabKit plugin lab](https://imagej.net/imagej-wiki-static/Labkit) from Matthias Arzt. This process assigns a distinct integer to all pixels within a cell region, and background pixels are labelled 0. A total of 4,672 cells were labelled across 80 distinct frames to create the final training dataset. 
 
+<br>
+
+<p align="center">
+  <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Segmentation_B.subtilis_inset.png" width=800">
+</p>
+
+<br>
 
 ## Links to the notebooks
 
