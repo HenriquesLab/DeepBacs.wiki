@@ -25,8 +25,6 @@ _Scale bars are 2 µm_
 * [Artificial labeling](https://github.com/HenriquesLab/DeepBugs/wiki/Artificial-Labeling)
 * [Prediction of super-resolution images](https://github.com/HenriquesLab/DeepBugs/wiki/Super-resolution-prediction)
 
-<br>
-
 ## Notebooks used in our work:
 
 All notebooks are implementations provided by the ZeroCostDL4Mic platform. Further documentation can be found on the [ZeroCostDL4Mic wiki](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki))
