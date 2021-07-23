@@ -2,11 +2,7 @@
 ## Analyzing bacterial bioimages with open-source deep learning approaches
 
 **Deep learning** is a powerful tool in many areas. In the last years, it also gained large popularity in the field of bioimage analysis.
-Yet, bacteriologists make only limited use of this technology, although there is great potential.
-
-<br>
-
-To leverage the use of DL in microbiology, we created several datasets of bacterial bioimages and tested DL networks for different image analysis tasks.
+Yet, bacteriologists make only limited use of this technology, although there is great potential. To leverage the use of DL in microbiology, we created several datasets of bacterial bioimages and tested DL networks for different image analysis tasks.
 
 Our work is based on the [ZeroCostDL4Mic](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki) platform, as it provides simple access to different DL networks and gives you free GPU computing power! For this it employs the [Google Colab](https://colab.research.google.com) platform.
 <br>
