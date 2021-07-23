@@ -1,2 +1,50 @@
-Things to add:
-* Everything
+# Artificial labeling
+
+In **artificial labeling** or **label-free prediction**, a neural network is used to predict pseudo-fluorescent images from bright field images. The network is trained with paired image data, consisting of a brigh light images (typically 3D data) and corresponding fluorescence images. After training (if successful), the network is able to predict fluorescence signal from the input bright field images. The advantages are obvious:
+
+* very gentle to the sample (no laser excitation required)
+* improved multiplexing capabilities (the bright field image is the same, no matter what is stained; so different networks can be trained and used to predict the fluorescence image of several targets)
+
+Artificial labeling was pioneered in two studies:
+
+* [**Label-free prediction of three-dimensional fluorescence images from transmitted-light microscopy**](https://www.nature.com/articles/s41592-018-0111-2) by *Chawin Ounkomol et al.* (also called **fnet**)
+* [**In Silico Labeling: Predicting Fluorescent Labels in Unlabeled Images**](https://doi.org/10.1016/j.cell.2018.03.040) by *Eric Christiansen et al.*
+
+These two studies used artificial labeling to stain multiple organelles or target structures in *3D brightfield images of mammalian cells*. For microbiology, artificial labeling was not performed yet. 
+
+We use 2D implementations of [fnet](https://www.nature.com/articles/s41592-018-0111-2) and [CARE](https://www.nature.com/articles/s41592-018-0216-7) to predict the bacterial cell membrane in brightfield images.
+
+## Important disclaimer
+
+Here are the links to the original articles/repositories of the networks we employ for denoising:
+
+**CARE:**
+
+- [**Content-aware image restoration: pushing the limits of fluorescence microscopy** by *Martin Weigert et al.*](https://www.nature.com/articles/s41592-018-0216-7)
+- CARE original code and documentation is freely available in [GitHub](https://github.com/csbdeep/csbdeep)
+
+<br>
+
+**fnet:**
+
+- [**Label-free prediction of three-dimensional fluorescence images from transmitted-light microscopy** by *Chawin Ounkomol et al.*](https://www.nature.com/articles/s41592-018-0111-2)
+- fnet code and documentation from the original publication (used here) is freely available in [GitHub](https://github.com/AllenCellModeling/pytorch_fnet/tree/release_1).
+
+**Please also cite these original papers when using U-Net with our notebook.**
+
+# Datasets
+
+Artificial labeling was used to predict Nile Red fluorescence signal in _E. coli_ brightfield images on different scales.
+* Diffraction limited images with 158 and 106 nm pixel size
+* Super-resolved images based on PAINT (see [here](https://www.pnas.org/content/103/50/18911) and [here](https://www.nature.com/articles/s41598-018-33052-3)) images recorded with Nile Red
+
+**Sample preparation and data acquisition**
+
+_E. coli_ K12 cells were grown in LB at 37°C and 220 rpm, fixed in mid-exponential phase (OD600 ~ 0.5) using a mixture of 2% formaldehyde and 0.1% glutaraldehyde, immobilized on poly-L-Lysine coated chamberslides and permeabilized with 0.5% TX-100 in PBS for 30 min (see [Spahn et al., 2018](https://www.nature.com/articles/s41598-018-33052-3)). For the widefield dataset, membranes were stained using 100 nM Nile Red in PBS and small time series of 50 images were recorded for the brightfield and fluorescence channel (561 nm excitation) on a commercial Nikon N-STORM setup.
+For super-resolution membrane images, 400 pM Nile Red in PBS was added and PAINT time series (6,000 - 10,000 frames) were recorded on a custom built setup for single-molecule detection (Nikon Ti-E body equipped with a 100x Plan Apo TIRF 1.49 NA oil objective) using 561 nm excitation (~ 1 kW/cm²) or a commercial N-STORM system with a similar objective and imaging parameters. Two image datasets were recorded using either a 1x or 1.5x tube lens (158 and 106 nm pixel size, respectively). PAINT images were reconstructed using Picasso (Schnitzbauer et al., 2017) and exported at different magnifications (8x for 158 nm pixel [ ~19.8 nm/px] and 6x for 106 nm pixel size [17.7 nm/px]). Corresponding bright field images were scaled similarly in Fiji without interpolation and registered with the PAINT image. Multiple 512 x 512 px² image patches were extracted from these images and used for model training. For artificial labeling in drug-treated cells, cells were exposed to the following antibiotics: 100 µg/ml rifampicin for 10 min, 50 µg/ml Chloramphenicol for 60 min, 2 µg/ml Mecillinam for 60 min . Further sample preparation and imaging was performed similar to untreated cells.
+
+<p align="center">
+  <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/E.coli_Artificial_labeling.png" width="500">
+</p>
+
+
