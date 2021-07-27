@@ -18,7 +18,7 @@ Here are the links to the original articles/repositories of the networks we empl
 - [**Learning Denoising from Single Noisy Images** by *Alexander Krull, Tim-Oliver Buchholz and Florian Jug*](https://arxiv.org/abs/1811.10980)
 - Noise2Void original code and documentation are freely available in [GitHub](https://github.com/juglab/n2v).
 
-**Please also cite these original papers when using U-Net with our notebook.**
+**Please also cite these original papers when using CARE or Noise2Void with our notebooks.**
 
 # Datasets
 
