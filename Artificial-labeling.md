@@ -32,12 +32,36 @@ Here are the links to the original articles/repositories of the networks we empl
 
 **Please also cite these original papers when using U-Net with our notebook.**
 
+# General requirements to perform artificial labeling
+
+In artificial labeling, the network detects features in brightfield, transmitted light or phase contrast images and converts them into a pseudofluorescent image. Due to the blackbox character of the DL network, it is not possible to know whether training will be successful _a priori_. Even if no prominent features are obviously visible for the human eye, the network might still be able to find features that allow predicting the target structure. However, **success is more likely when features are already detectable by eye**.
+
+**_For mammalian specimen, examples of such structures are:_**
+* the nucleus, which is a very prominent feature in brightlight images (see [fnet paper](https://www.nature.com/articles/s41592-018-0111-2))
+* mitochondria, which appear as darker or brighter structures (depending on the focus) due to high membrane packaging (see [ZeroCostDL4Mic example dataset](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Label-free-prediction---fnet))
+
+Brightlight images of bacteria are less feature-rich. The main target here is the cell envelop, as typically there is a prominent intensity gradient from background to the bacteria cytosol. 
+
+_**However, there are further structures that are eventually suited for artificial labeling:**_
+* outer membrane vesicles (at least the larger ones)
+* the nucleoid (which appears as bright structure at certain focal planes)
+* inclusion bodies (appear as dark spots or areas due to their high packing)
+* cell poles and invaginations (that can be detected due to their curvature, as done using conventional postprocessing i.e. in [MicrobeJ](https://dx.doi.org/10.1038%2Fnmicrobiol.2016.77))
+
+### Dataset requirements
+
+In order to train a network for artificial labeling, a **paired dataset of brightfield and fluorescent images** is required. As for every DL approach, more data is better, as networks generalize better on diverse datasets. However, several 10s of images might suffice (data augmentation helps a lot here) and yield suitable models. **The image pairs should be registered as good as possible**, so that the network can learn the exact transformation. Improper registration may lead to poor performance or even introduction of artifacts. This can be checked by overlaying the brightfield and fluorescence image in ImageJ/Fiji. Mismatches should be corrected (often, simple translation of one channel can be used for this purpose).
+
+### Important 
+Always set aside a few image pairs for validation of the trained model. These images may not be seen by the network and can be used to quantify model performance (see the corresponding [ZeroCostDL4Mic page](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki/Quality-control-of-trained-models) for further details)
+
 # Datasets
-### Artificial labeling of membranes in E. coli cells
+### Artificial labeling of membranes in _E. coli_ cells
 
 Artificial labeling was used to predict Nile Red fluorescence signal in _E. coli_ brightfield images on different scales.
 * Diffraction limited images with 158 and 106 nm pixel size
 * Super-resolved images based on PAINT (see [here](https://www.pnas.org/content/103/50/18911) and [here](https://www.nature.com/articles/s41598-018-33052-3)) images recorded with Nile Red
+
 
 **Sample preparation and data acquisition**
 
@@ -49,3 +73,9 @@ For super-resolution membrane images, 400 pM Nile Red in PBS was added and PAINT
 </p>
 
 
+## Training fnet in google colab
+
+| Network | Link to example training and test dataset | Pretrained models | Direct link to notebook in Colab |
+|:-:|:-:|:-:|:-:|
+| CARE (2D) | [_E. coli_ nucleoid dynamics](https://zenodo.org/) | [here](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| Label-free prediction (fnet) | [here](https://zenodo.org/) | [here](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_ZeroCostDL4Mic.ipynb) |
