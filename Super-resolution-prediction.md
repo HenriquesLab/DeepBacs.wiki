@@ -66,4 +66,4 @@ For _S. aureus_, widefield images were recorded separately before acquiring the 
 
 | Network | Link to example training and test dataset | Pretrained models | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|
-| CARE (2D) | [_E. coli_ SR prediction](https://zenodo.org/) and [_S. aureus_ SR prediction](https://zenodo.org/) | [_E. coli_ model](https://zenodo.org/) and [_S. aureus_ model](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| CARE (2D) | [_E. coli_](https://zenodo.org/) and [_S. aureus_](https://zenodo.org/) | [_E. coli_ model](https://zenodo.org/) and [_S. aureus_ model](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
