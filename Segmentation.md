@@ -76,10 +76,8 @@ Input image format ground-truth data varies depending on the network used.
 
 - **U-Net/CARE:** TIFF format; binary segmentation masks as ground truth
 - **StarDist/SplineDist:** TIFF format; instance-labeled mask images as ground truth
-- **pix2pix:** PNG format; ground truth can be anything, but binary mask images worked best for us
+- **pix2pix:** PNG format; For ground truth, binary mask images worked best for us
 
-_Note that this is true for the implementations that we use, but might be different for newer versions or other implementations._
-<br>
 
 Instance-labeled mask images can be created using [Fiji](https://fiji.sc/). This requires the segmented single-cell instances being present as ROIs in the ROI Manager. When e.g. annotating images manually using the "Custom ROI" tool, the selection can be added to the ROI Manager pressing "CNTR + t" or by pressing the "Add" button in the ROI Manager. When all ROIs are drawn, a ROI map can be created using the [LOCI plugin](https://eliceirilab.org/software/fiji-plugins/) (it can be downloaded via its Fiji download site). For this, call the "ROI Map" function via the command line, which creates an image with a unique gray value for each ROI. This is required by the networks to detect the single cell instances and map it to the input image.
 
