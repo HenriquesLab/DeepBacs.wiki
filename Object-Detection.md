@@ -53,6 +53,19 @@ As for every DL method, accurate annotations are key to a good-performing model.
 * The **example dataset** can be found here: 
 * The **pretrained model** can be found here:
 
+<br>
+
+### Network training parameters
+
+YOLOv2 networks for the detection of _E. coli_ growth stages were trained using the following parameters: 
+
+| Task                     | Images (train/test) | Epochs | Image size    | Train cycles | Batch size | LR     | % Valid. | Augmentation   | Penalties (FNP, FPP, PSP, FCP) | Training time |
+| :------------------------: | :-------------------: | :------: | :-------------: | :------------: | :----------: | :------: | :--------: | :--------------: | :------------------------------: | :-------------: |
+| Growth stage (large FoV) | 25/15               | 100    | 512 x 512 px² | 4            | 4          | 0.0003 | 20       | 4x (flip/rot.) | 5, 1, 3, 3                     | 1 h 31 min    |
+| Growth stage (small FoV) | 100/60              | 100    | 256 x 256 px² | 4            | 8          | 0.0003 | 20       | 4x (flip/rot.) | 5, 1, 3, 3                     | 34 min        |
+
+<br>
+
 ## Antibiotic phenotyping
 
 **Sample preparation**
@@ -77,6 +90,20 @@ _Note that the bounding boxes for the antibiotic treated cells is not shown in t
 
 * The **example dataset** can be found here: 
 * The **pretrained model** can be found here:
+
+
+<br>
+
+### Network training parameters
+
+YOLOv2 networks for antibiotic profiling of _E. coli_ cells were trained using the following parameters: 
+
+| Task                     | Images (train/test) | Epochs | Image size    | Train cycles | Batch size | LR     | % Valid. | Augmentation   | Penalties (FNP, FPP, PSP, FCP) | Training time |
+| :------------------------: | :-------------------: | :------: | :-------------: | :------------: | :----------: | :------: | :--------: | :--------------: | :------------------------------: | :-------------: |
+| Antibiotic profiling     | 153/32 (50) | 100 | 400 x 400 px² | 4 | 16 | 0.001  | 20 | 8x (flip/rot.) | 4, 2, 1, 2 | 2 h 33 min |
+
+
+<br>
 
 ## Training YOLOv2 in google colab
 
