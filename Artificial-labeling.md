@@ -73,9 +73,12 @@ For super-resolution membrane images, 400 pM Nile Red in PBS was added and PAINT
 </p>
 
 
-## Training fnet in google colab
+## Links to the notebooks
+
+**The ZeroCostDL4Mic notebooks used for artificial labeling in DeepBugs can be accessed here**<br>
+
 
 | Network | Link to example training and test dataset | Pretrained models | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|
 | CARE (2D) | [_E. coli_ nucleoid dynamics](https://zenodo.org/) | [here](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
-| Label-free prediction (fnet) | [here](https://zenodo.org/) | [here](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_ZeroCostDL4Mic.ipynb) |
+| Label-free prediction (fnet) 2D | [here](https://zenodo.org/) | [here](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_2D_ZeroCostDL4Mic.ipynb) |
