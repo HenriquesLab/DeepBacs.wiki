@@ -72,6 +72,19 @@ For super-resolution membrane images, 400 pM Nile Red in PBS was added and PAINT
   <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/E.coli_Artificial_labeling.png" width="500">
 </p>
 
+<br>
+
+### Network training
+
+Networks for artificial labeling of _E. coli_ membranes were trained via the ZeroCostDl4Mic platform using the following parameters: 
+
+| Imaging Mode      | Scaling | Network | Images (train/test) | Epochs | Steps         | Image size        | Patch size (#/img) | Batch size | LR     | % Valid.       | Augmentation   | Train time |
+| :-----------------: | :-------: | :-------: | :-------------------: | :------: | :-------------: | :-----------------: | :------------------: | :----------: | :------: | :--------------: | :--------------: | :----------: |
+| Widefield    | none    | fnet    | 56/8                | n.a.   | 200000 | 256 x 256 px² | 128 x 128 px² (1)  | 2          | 0.001  | 10       | 4x (flip/rot.) | 1 h 43 min |
+| Widefield    | none    | CARE    | 56/8                | 300    | 200    | 256 x 256 px² | 64 x 64 px² (4)    | 4          | 0.0004 | 10       | 4x (flip/rot.) | 57 min     |
+| PAINT        | 8x      | fnet    | 33/20               | n.a.   | 200000 | 512 x 512 px² | 128 x 128 px² (1)  | 4          | 0.0004 | 10       | 4x (flip/rot.) | 2 h 27 min |
+| PAINT        | 8x      | CARE    | 33/20               | 300    | 100    | 512 x 512 px² | 256 x 256 px² (1)  | 4          | 0.0004 | 10       | 4x (flip/rot.) | 1 h 33 min |
+<br>
 
 ## Links to the notebooks
 
