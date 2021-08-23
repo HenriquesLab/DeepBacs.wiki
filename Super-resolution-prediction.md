@@ -2,17 +2,16 @@
 
 Bacteriology suffers strongly from the diffraction limit of light, as many processes occur at subdiffraction scale. Therefore, gaining subdiffraction information from diffraction-limited images represents a very desirable task.
 
-**Meanwhile, there have been several publications demonstrating the potential of DL networks for this task:**
+**Up to date, there have been several publications demonstrating the potential of DL networks for this task, for example:**
 
 * [**Deep learning enables cross-modality super-resolution in fluorescence microscopy**](https://www.nature.com/articles/s41592-018-0239-0) from the _Aydogan Ozcan lab_
 * [**Content-aware image restoration: pushing the limits of fluorescence microscopy**](https://www.nature.com/articles/s41592-018-0216-7) from the _Eugene W. Myers lab_
 * [**Evaluation and development of deep neural networks for image super-resolution in optical microscopy**](https://www.nature.com/articles/s41592-020-01048-5) from the _Dong Li lab_
 * [**Three-dimensional residual channel attention networks denoise and sharpen fluorescence microscopy image volumes**](https://www.nature.com/articles/s41592-021-01155-x) from the _Hari Shroff lab_
-* some more and steadily growing (showing the need and potential of this task)
 
-In these publications, super-resolution prediction has been demonstrated for different technques, i.e. _confocal-to-STED_ or _widefield-to-SIM_. 
+In these publications, super-resolution prediction was demonstrated for different technques, i.e. _confocal-to-STED_ or _widefield-to-SIM_. 
 
-**Here, we demonstrate widefield-to-SIM prediction for labeled membranes in live _E. coli_ and -S. aureus_ cells using [CARE](https://www.nature.com/articles/s41592-018-0216-7)**
+**Here, we demonstrate widefield-to-SIM prediction for labeled membranes in live _E. coli_ and _S. aureus_ cells using [CARE](https://www.nature.com/articles/s41592-018-0216-7)**
 
 ## Important disclaimer
 
@@ -61,6 +60,19 @@ For _S. aureus_, widefield images were recorded separately before acquiring the 
 <p align="center">
    <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Examples_SR_prediction.png" width="800">
 </p>
+
+<br>
+
+### Network training parameters
+
+CARE models for the prediction of SIM images of _E. coli_ and _S. aureus_ cells were trained using the following parameters: 
+
+| Organism  | Scaling | Network | Images (train/test) | Epochs | Steps | Image size      | Patch size (#/img) | Batch size | LR     | % Valid. | Augmentation   | Train time |
+| :---------: | :-------: | :-------: | :-------------------: | :------: | :-----: | :---------------: | :------------------: | :----------: | :------: | :--------: | :--------------: | :----------: |
+| E. coli   | 2x      | CARE    | 55/5 (link)         | 300    | 2500  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 6 h 6 min  |
+| S. aureus | 2x      | CARE    | 94/5 (link)         | 300    | 3000  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 7 h 23 min |
+
+<br>
 
 ## Training in google colab
 
