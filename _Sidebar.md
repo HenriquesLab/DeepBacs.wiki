@@ -12,9 +12,3 @@
 
 * Links to datasets and models
 * Training Parameters
-
-**Tips and Tricks**
-
-* About selecting training parameters
-* Validating your model
-* What is this all good for?
