@@ -115,6 +115,18 @@ For segmentation of _S. aureus_ bright field images (corresponding to the Nile R
 
 <br>
 
+
+### Network training parameters
+
+Networks for _S. aureus_ segmentation were trained using the following parameters: 
+
+| Mode         | Network  | Images (train/test) | Epochs | Steps | Image size    | Patch size    | Batch size | LR     | % Valid. | Augmentation   | Misc.           | Train time    |
+| :------------: | :--------: | :-------------------: | :------: | :-----: | :-------------: | :-------------: | :----------: | :------: | :--------: | :--------------: | :---------------: | :-------------: |
+| Brightfield  | StarDist | 28/5                | 400    | 22    | 256 x 256 px² | 256 x 256 px² | 4          | 0.0003 | 20       | 4x (flip/rot.) | grid 1, 32 rays | 24 min 53 sec |
+| Fluorescence | StarDist | 28/5                | 400    | 24    | 256 x 256 px² | 256 x 256 px² | 4          | 0.0003 | 20       | 4x (flip/rot.) | grid 1, 32 rays | 53 min 27 sec |
+
+<br>
+
 ## _E. coli_ dataset ##
 
 **The _E. coli_ dataset consists of paired brightfield images and segmentation masks.**
@@ -131,9 +143,23 @@ _E. coli_ MG1655 cultures were grown in LB Miller at 37°C and 220 rpm overnight
 <br>
 <br>
 
+
+### Network training parameters
+
+Networks for _E. coli_ brightfield segmentation were trained using the following parameters: 
+
+| Mode         | Network  | Images (train/test) | Epochs | Steps | Image size    | Patch size    | Batch size | LR     | % Valid. | Augmentation   | Misc.           | Train time    |
+| :------------: | :--------: | :-------------------: | :------: | :-----: | :-------------: | :-------------: | :----------: | :------: | :--------: | :--------------: | :---------------: | :-------------: |
+| Brightfield  | U-Net    | 19/15 | 100 | 30   | 1024 x 1024 px² | 512 x512 px²  | 2 | 0.0003 | 10   | Flip/Shear     |                 | 23 min        |
+| Brightfield  | CARE     | 19/15 | 100 | 300  | 1024 x 1024 px² | 128 x 128 px² | 8 | 0.0004 | 20   | 4x (flip/rot.) |                 | 42 min 16 sec |
+| Brightfield  | StarDist | 19/15 | 200 | 30   | 1024 x 1024 px² | 512 x512 px²  | 2 | 0.0003 | 20   | 4x (flip/rot.) | grid 1, 80 rays | 45 min 23 sec |
+| Brightfield  | pix2pix  | 19/15 | 500 | n.a. | 1024 x 1024 px² | 256 x 256 px² | 1 | 0.0002 | n.a. | 4x (flip/rot.) |                 | 47 min 57 sec |
+
+<br>
+
 ## _B. subtilis_ dataset ##
 
-**The _E. coli_ dataset consists of paired brightfield images and segmentation masks and was provided by Mia Conduit and Séamus Holden.**
+**The _B. subtilis_ dataset consists of paired brightfield images and segmentation masks and was provided by Mia Conduit and Séamus Holden.**
 
 _B. subtilis_ cells expressing FtsZ-GFP were prepared as described in [Whitley et al., 2021][Link_FtsZ_treadmilling] (strain SH130, PY79 _Δhag ftsZ::ftsZ-gfp-cam_). Strains were taken from glycerol stocks kept at -80°C and streaked onto nutrient agar (NA) plates containing 5µg/ml chloramphenicol then grown overnight at 37°C. Liquid cultures were started by inoculating time-lapse medium (TLM) ([de Jong et al., 2011][link_agarose_pads]) with a single colony and growing overnight at 30°C with 200 rpm agitation. The following morning, cultures were diluted into chemically defined medium (CDM) containing 5µg/ml chloramphenicol to OD600  0.1, and grown at 30°C until the required optical density was achieved.
 All imaging was done on a custom-built, 100X inverted microscope. A 100x TIRF objective (Nikon CFI Apochromat TIRF 100XC Oil), a 200mm tube lens (Thorlabs TTL200) and Prime BSI sCMOS camera (Teledyne Photometrics) were used achieving an imaging pixel size of 65nm/pixel. Cells were illuminated with a 488 nm laser (Obis) and imaged using a custom ring-TIRF module operated in ring-HiLO ([Ellefsen et al., 2015](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136055)). A pair of galvanometer mirrors (Thorlabs) spinning at 200Hz provides uniform, high SNR illumination ([Whitley et al., 2021][Link_FtsZ_treadmilling]).
@@ -147,6 +173,32 @@ To create the training dataset, 10 frames were extracted from each time-lapse ap
 <p align="center">
   <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Segmentation_B.subtilis_inset.png" width=800">
 </p>
+
+<br>
+
+# Network training parameters
+
+Networks for _B. subtilis_ segmentation were trained using the following parameters: 
+
+| Mode         | Network  | Images (train/test) | Epochs | Steps | Image size    | Patch size    | Batch size | LR     | % Valid. | Augmentation   | Misc.           | Train time    |
+| :------------: | :--------: | :-------------------: | :------: | :-----: | :-------------: | :-------------: | :----------: | :------: | :--------: | :--------------: | :---------------: | :-------------: |
+| Fluorescence | SplineDist | 32/10 | 800  | 25   | 512 x 512 px²   | 256 x 256 px² | 4  | 0.0003 | 20   | 4x (flip/rot.) | grid 2          | 5 h 11 min    |
+| Fluorescence | CARE       | 80/10 | 50   | 2000 | 1024 x 1024 px² | 64 x 64 px²   | 16 | 0.001  | 20   | 4x (flip/rot.) |                 | 1h 7 min      |
+| Fluorescence | StarDist   | 80/10 | 400  | 80   | 1024 x 1024 px² | 512 x 512 px² | 4  | 0.0003 | 10   | 4x (flip/rot.) | grid 2, 64 rays | 4 h 20 min    |
+| Fluorescence | pix2pix    | 80/10 | 1000 | n.a. | 1024 x 1024 px² | 256 x 256 px² | 1  | 0.0002 | n.a. | 4x (flip/rot.) |                 | 5h 50 min     |
+
+<br>
+
+## Mixed dataset (_S. aureus_, _E. coli_ and _B. subtilis_) ##
+
+In addition to the separate datasets, we also trained a StarDist model on a pooled dataset. To train the mixed model, we used the following parameters:
+
+| Mode         | Network  | Images (train/test) | Epochs | Steps | Image size    | Patch size    | Batch size | LR     | % Valid. | Augmentation   | Misc.           | Train time    |
+| :------------: | :--------: | :-------------------: | :------: | :-----: | :-------------: | :-------------: | :----------: | :------: | :--------: | :--------------: | :---------------: | :-------------: |
+| mixed model  | StarDist | 155/35 | 200  | 120  | varying         | 256 x 256 px² | 4 | 0.0003 | 10   | 3x (flip/rot.) | grid 2 | 44 min 34 sec |
+
+
+**This model can also be downloaded from Zenodo ([here](www.zenodo.org)) and used either in the ZeroCostDL4Mic platform or in the StarDist Fiji plugin.**
 
 <br>
 
