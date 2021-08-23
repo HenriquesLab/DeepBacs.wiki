@@ -38,6 +38,19 @@ _E. coli_ strain CS01 carrying a chromosomal H-NS-mScarlet-I protein fusion (par
 * The **training dataset** can be found here: 
 * The **pretrained model** can be found here:
 
+<br>
+
+### Network training parameters
+
+Networks for denoising of live-cell nucleoid dynamics in _E. coli_ were trained using the following parameters: 
+
+| Network | Images (train/test) | Epochs | Steps | Image size    | Patch size (#/img) | Batch size | LR     | % Valid. | Augmentation   | Train time  |
+| :-------:| :-------------------: | :------: | :-----: | :-------------: | :------------------: | :----------: | :------: | :--------: | :--------------: | :-----------: |
+| CARE    | 28/2                | 100    | 600   | 512 x 512 px² | 64 x 64 px² (50)   | 8          | 0.0004 | 10       | 4x (flip/rot.) | 30 min 34 s |
+| N2V     | 28/2                | 200    | 101   | 512 x 512 px² | 64 x 64 px² (50)   | 128        | 0.0004 | 10       | 4x (flip/rot.) | 41 min      |
+
+<br>
+
 ### Denoising of VerCINI images of FtsZ in live _B. subtilis_
 
 **Data generation:**
@@ -46,17 +59,30 @@ The raw data analysed here were acquired and analysed as presented in [Whitley e
 Silicone micropillar wafers were nanofabricated and used to prepare agarose microholes as described previously (Whitley et al., 2021). The agarose pad was transferred into a gene frame, and agarose surrounding the micro-hole array was cut away. Concentrated liquid cell culture at mid exponential phase (OD600 ~ 0.4) was loaded onto the pad and centrifugation using an Eppendorf 5810 centrifuge with MTP/Flex buckets loaded individual cells into the microholes. The pad was then washed to remove unloaded cells. This repeated several times until a sufficient level cell loading was achieved. 
 Cells were imaged at 1 frame/second with continuous exposure for 2 minutes at 1-8 W/cm2. Lateral drift was then corrected using [StackReg](https://doi.org/10.1109/83.650848). 
 
-**Network training:**
-
-As Noise2Void can be used on the image to be denoised itself, we used the first image frame of the time series we aimed to denoise.
+<br>
 
 <p align="center">
   <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Example_B.subtilis_VerCINI.png" width="800">
 </p>
 
+<br>
+
 * The **training dataset** can be found here: 
 * The **pretrained model** can be found here:
 
+<br>
+
+### Network training:
+
+As Noise2Void can be used on the image to be denoised itself, we used the first image frame of the time series we aimed to denoise.
+
+Training was performed using the following parameters: 
+
+| Network | Images (train/test) | Epochs | Steps | Image size    | Patch size (#/img) | Batch size | LR     | % Valid. | Augmentation   | Train time  |
+| :-------:| :-------------------: | :------: | :-----: | :-------------: | :------------------: | :----------: | :------: | :--------: | :--------------: | :-----------: |
+| N2V | 3/n.a. | 200 | 44  | 1024 x 1024 px² | 64 x 64 px² (500) | 128 | 0.0004 | 10 | 4x (flip/rot.) | 18 min |
+
+<br>
 
 ## Training in google colab
 
