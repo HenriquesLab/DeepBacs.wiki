@@ -34,7 +34,7 @@ Here are the links to the original articles/repositories of the networks we empl
 
 # Datasets
 
-**In DeepBugs, we provide two datasets:**
+**In DeepBacs, we provide two datasets:**
 
 * Live _E. coli_ cells labeled with FM5-95 and recorded with structured illumination microscopy (SIM)
 * Live _S. aureus_ cells labeled with Nile Red and recorded with structured illumination microscopy (SIM)
