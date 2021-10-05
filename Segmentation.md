@@ -11,7 +11,7 @@ Typically, segmentation extracts single-cell instances from images containing ma
 The image above illustrates segmentation using a U-Net based neural network. Paired training image data (top) is fed into the U-Net, which learns to transform the input into the segmented output. The network can then be used to segment new input data (bottom). 
 
 As microbial datasets are very diverse, they often require a separate image analysis pipeline, classifier or model for a specific condition (strain, growth condition, microscopy technique). 
-<br><br>**In DeepBugs, we provide the following datasets:**
+<br><br>**In DeepBacs, we provide the following datasets:**
 <br><br>
 
 | Organism | Image type | Link to training and test dataset | Associated publication | 
@@ -204,7 +204,7 @@ In addition to the separate datasets, we also trained a StarDist model on a pool
 
 ## Links to the notebooks
 
-**The ZeroCostDL4Mic notebooks used for segmentation in DeepBugs can be accessed here**<br>
+**The ZeroCostDL4Mic notebooks used for segmentation in DeepBacs can be accessed here**<br>
 
 
 | Network | Paper(s) | Direct link to notebook in Colab |
