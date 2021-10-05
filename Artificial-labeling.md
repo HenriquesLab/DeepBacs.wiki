@@ -88,7 +88,7 @@ Networks for artificial labeling of _E. coli_ membranes were trained via the Zer
 
 ## Links to the notebooks
 
-**The ZeroCostDL4Mic notebooks used for artificial labeling in DeepBugs can be accessed here**<br>
+**The ZeroCostDL4Mic notebooks used for artificial labeling in DeepBacs can be accessed here**<br>
 
 
 | Network | Link to example training and test dataset | Pretrained models | Direct link to notebook in Colab |
