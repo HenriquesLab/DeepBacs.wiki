@@ -1,4 +1,4 @@
-# DeepBugs 
+# DeepBacs 
 ## Analyzing bacterial bioimages with open-source deep learning approaches
 
 **Deep learning** is a powerful tool in many areas. In the last years, it also gained large popularity in the field of bioimage analysis.
