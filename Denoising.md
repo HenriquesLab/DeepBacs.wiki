@@ -68,7 +68,6 @@ Cells were imaged at 1 frame/second with continuous exposure for 2 minutes at 1-
 <br>
 
 * The **training dataset** can be found here: 
-* The **pretrained model** can be found here:
 
 <br>
 
@@ -89,6 +88,6 @@ Training was performed using the following parameters:
 | Network | Link to example training and test dataset | Pretrained models | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|
 | CARE (2D) | [_E. coli_ nucleoid dynamics](https://zenodo.org/) | [here](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
-| N2V (2D) | [_B. subtilis_ FtsZ dynamics](https://zenodo.org/) | [here](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_2D_ZeroCostDL4Mic.ipynb) |
+| N2V (2D) | [_B. subtilis_ FtsZ dynamics](https://zenodo.org/) | - | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_2D_ZeroCostDL4Mic.ipynb) |
 
 **LINKS STILL HAVE TO BE ADDED**
