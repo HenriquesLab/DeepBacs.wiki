@@ -57,7 +57,7 @@ All notebooks are implementations provided by the ZeroCostDL4Mic platform. Furth
 * [Lucas von Chamier](https://twitter.com/ChamierLucas)
 * [Seamus Holden](https://twitter.com/seamus_holden)
 * Mia Conduit
-* [Mariana de Gomes Pinho](https://twitter.com/pinholab)
+* [Mariana Gomes de Pinho](https://twitter.com/pinholab)
 * [Guillaume Jacquemet](https://twitter.com/guijacquemet)
 * [Mike Heilemann](https://orcid.org/0000-0002-9821-3578)
 * [Ricardo Henriques](https://twitter.com/HenriquesLab)
