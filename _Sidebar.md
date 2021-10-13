@@ -10,5 +10,5 @@
 
 **Further info**
 
-* Links to datasets and models
+* [Links to datasets and models](https://github.com/HenriquesLab/DeepBacs/wiki/Links-to-datasets-and-models)
 * Training Parameters
