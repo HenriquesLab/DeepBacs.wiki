@@ -214,7 +214,7 @@ Cell instances can be computed from the semantic segmentations using this [this 
 The macro will create a new folder with the name specified in `new_folder_seg`. Each cell in the image will be labelled with a unique pixel value.
 
 <p align="center">
-  <img src="https://github.com/HenriquesLab/DeepBacs/blob/main/wiki_files/Example_instances_from_semantic.png" width=500">
+  <img src="https://github.com/HenriquesLab/DeepBacs/blob/main/wiki_files/Example_instances_from_semantic.png" width=650">
 </p>
 
 # Network training parameters
