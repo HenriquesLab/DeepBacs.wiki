@@ -33,6 +33,7 @@ All notebooks are implementations provided by the ZeroCostDL4Mic platform. Furth
 | Network | Paper(s) | Task | Link to DeepBac example training and test dataset | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|:-:|
 | U-Net (2D) | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Segmentation | add segmentation link here | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_2D_ZeroCostDL4Mic.ipynb) |
+| U-Net (2D) multilabel | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | Semantic segmentation | add segmentation link here | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/U-Net_2D_Multilabel_ZeroCostDL4Mic.ipynb) |
 | StarDist (2D) | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2]  | Instance segmentation of star-convex objects | add segmentation link here | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/StarDist_2D_ZeroCostDL4Mic.ipynb) |
 | SplineDist | [here](https://www.biorxiv.org/content/10.1101/2020.10.27.357640v2) | Instance segmentation | add segmentation link here | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/SplineDist_2D_ZeroCostDL4Mic.ipynb) |
 | Noise2Void (2D) | [here][N2V_arXiv_link] | Denoising | [_B. subtilis_ FtsZ](add link) and [_E. coli_ nucleoid](add link) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_2D_ZeroCostDL4Mic.ipynb) |
@@ -57,6 +58,7 @@ All notebooks are implementations provided by the ZeroCostDL4Mic platform. Furth
 * [Lucas von Chamier](https://twitter.com/ChamierLucas)
 * [Seamus Holden](https://twitter.com/seamus_holden)
 * Mia Conduit
+* [Estibaliz Gómez de Mariscal](https://twitter.com/gomez_mariscal)
 * [Mariana Gomes de Pinho](https://twitter.com/pinholab)
 * [Guillaume Jacquemet](https://twitter.com/guijacquemet)
 * [Mike Heilemann](https://orcid.org/0000-0002-9821-3578)
@@ -64,6 +66,20 @@ All notebooks are implementations provided by the ZeroCostDL4Mic platform. Furth
 
 
 ### You can find our preprint here ## add preprint link here ##
+
+```bibtex
+@article{cspahn2021,
+  title={DeepBacs: Bacterial image analysis using open-source deep learning approaches},
+  author={Spahn, Christoph and Laine, Romain F. and Matos Pereira, Pedro and von Chamier, Lucas and Conduit, Mia and G{\'o}mez-de-Mariscal, Estibaliz and Gomes de Pinho, Mariana and Jacquemet, Guillaume and Holden, S{\'{e}}amus and Heilemann, Mike and Henriques, Ricardo},
+  journal={ },
+  year={},
+  volume={},
+  number={},
+  pages={},
+  URL = {},
+  doi = {}
+}
+```
 
   [Unet_arXiv_link]: https://arxiv.org/abs/1505.04597
   [Unet_Github_link]: https://github.com/zhixuhao/unet
