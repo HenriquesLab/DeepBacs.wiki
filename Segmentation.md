@@ -19,6 +19,7 @@ As microbial datasets are very diverse, they often require a separate image anal
 |_S. aureus_ | Brightfield and Fluorescence | [here][Zenodo_link_S.aureus] | unpublished |
 | _E. coli_ | Brightfield | [here][Zenodo_link_E.coli_BF] | unpublished | 
 | _B. subtilis_ | Fluorescence | [here][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling] |
+| _B. subtilis_ | Fluorescence - Multilabel dataset | [here][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling] |
 | **Mixed dataset** | Fluorescence and brightfield | [here][Zenodo_link_B.subtilis] | unpublished and [here][Link_FtsZ_treadmilling] |
 
 <br>
@@ -67,7 +68,7 @@ CARE original code and documentation is freely available in [GitHub](https://git
 
 The source code of the PyTorch implementation of pix2pix is freely available in [GitHib](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix)
 
-**Please also cite these original papers when using U-Net with our notebook.**
+**Please also cite these original papers when using U-Net, StarDist, SplineDist, CARE or pix2pix with our notebook.**
 
 # Preparation of data for segmentation task
 
@@ -93,7 +94,15 @@ Once the images have been annotated for instance or binary segmentation, the sem
 - Change the `input_folder` with the name of the folder that contains the segmentations, e.g. `input_folder = "target/";`.
 - Click on Run > Run (or `Ctrl + r`).
 
-The macro will create a new folder with the name specified in `new_folder_seg`. The pixels in the new images will have value 0, 1 and 2 for the background, cell body and cell boundary respectively.
+The macro will create a new folder with the name specified in `new_folder_seg`. The pixels in the new images will have value 0, 1 and 2 for the background, cell body and cell boundary respectively (see example below).
+
+<p align="center">
+  <img src="https://github.com/HenriquesLab/DeepBacs/blob/main/wiki_files/A_Multilabel_U-Net_example_B.subtilis.png" width=650">
+</p>
+
+<br>
+
+
 
 # Datasets
 
@@ -163,7 +172,8 @@ Networks for _E. coli_ brightfield segmentation were trained using the following
 
 | Mode         | Network  | Images (train/test) | Epochs | Steps | Image size    | Patch size    | Batch size | LR     | % Valid. | Augmentation   | Misc.           | Train time    |
 | :------------: | :--------: | :-------------------: | :------: | :-----: | :-------------: | :-------------: | :----------: | :------: | :--------: | :--------------: | :---------------: | :-------------: |
-| Brightfield  | U-Net    | 19/15 | 100 | 30   | 1024 x 1024 px² | 512 x512 px²  | 2 | 0.0003 | 10   | Flip/Shear     |                 | 23 min        |
+| Brightfield  | U-Net    | 19/15 | 100 | 30   | 1024 x 1024 px² | 512 x512 px²  | 2 | 0.0003 | 10   | Flip/Shear     |                 | 23 min |
+| Brightfield  | Multilabel U-Net    | 19/15 | 500 | 17   | 1024 x 1024 px² | 512 x512 px²  | 4 | 0.0003 | 10   | 4x (all options) | 2 pooling steps | 1 h 8 min |
 | Brightfield  | CARE     | 19/15 | 100 | 300  | 1024 x 1024 px² | 128 x 128 px² | 8 | 0.0004 | 20   | 4x (flip/rot.) |                 | 42 min 16 sec |
 | Brightfield  | StarDist | 19/15 | 200 | 30   | 1024 x 1024 px² | 512 x512 px²  | 2 | 0.0003 | 20   | 4x (flip/rot.) | grid 1, 80 rays | 45 min 23 sec |
 | Brightfield  | pix2pix  | 19/15 | 500 | n.a. | 1024 x 1024 px² | 256 x 256 px² | 1 | 0.0002 | n.a. | 4x (flip/rot.) |                 | 47 min 57 sec |
@@ -213,6 +223,8 @@ Networks for _B. subtilis_ segmentation were trained using the following paramet
 
 | Mode         | Network  | Images (train/test) | Epochs | Steps | Image size    | Patch size    | Batch size | LR     | % Valid. | Augmentation   | Misc.           | Train time    |
 | :------------: | :--------: | :-------------------: | :------: | :-----: | :-------------: | :-------------: | :----------: | :------: | :--------: | :--------------: | :---------------: | :-------------: |
+| Fluorescence | U-Net | 80/10 | 100 | 29   | 1024 x 1024 px²   | 512 x 512 px² | 10  | 0.001 | 10   | 4x (flip/rot.) |           | 47 min |   
+| Fluorescence | Multi-label U-Net| 80/10 | 200 | 83   | 1024 x 1024 px²   | 256 x 256 px² | 8  | 0.0005 | 10   | 4x (all options) | 3 pooling steps | 1 h 10 min |   
 | Fluorescence | SplineDist | 32/10 | 800  | 25   | 512 x 512 px²   | 256 x 256 px² | 4  | 0.0003 | 20   | 4x (flip/rot.) | grid 2          | 5 h 11 min    |
 | Fluorescence | CARE       | 80/10 | 50   | 2000 | 1024 x 1024 px² | 64 x 64 px²   | 16 | 0.001  | 20   | 4x (flip/rot.) |                 | 1h 7 min      |
 | Fluorescence | StarDist   | 80/10 | 400  | 80   | 1024 x 1024 px² | 512 x 512 px² | 4  | 0.0003 | 10   | 4x (flip/rot.) | grid 2, 64 rays | 4 h 20 min    |
@@ -241,6 +253,7 @@ In addition to the separate datasets, we also trained a StarDist model on a pool
 | Network | Paper(s) | Direct link to notebook in Colab |
 |:-:|:-:|:-:|
 | U-Net (2D) | [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/U-Net_2D_ZeroCostDL4Mic.ipynb) |
+| U-Net (2D) multilabel| [here][Unet_NMeth_link] and [here][Unet_arXiv_link] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Beta%20notebooks/U-Net_2D_Multilabel_ZeroCostDL4Mic.ipynb) |
 | StarDist (2D) | [here][Stardist_arXiv_link1] and [here][Stardist_arXiv_link2] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/StarDist_2D_ZeroCostDL4Mic.ipynb) |
 | CARE (2D) | [here][CARE_NatMethods_link] | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
 | pix2pix | [here][Pix2pix_paper]  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/pix2pix_ZeroCostDL4Mic.ipynb) |
