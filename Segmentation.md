@@ -85,10 +85,10 @@ Instance-labeled mask images can be created using [Fiji](https://fiji.sc/). This
 
 Once the images have been annotated for instance or binary segmentation, the semantic segmentation labels can be computed using [this ImageJ macro][semantic_ij_macro] which calls [MorpholibJ](https://imagej.net/plugins/morpholibj) plugin:
 
-- Open Fiji and install MorpholibJ from ImageJ update sites. Detailed instructions [here](https://imagej.net/plugins/morpholibj#installation)
-- Restart Fiji
+- Open Fiji and install MorpholibJ from ImageJ update sites. Detailed instructions [here](https://imagej.net/plugins/morpholibj#installation).
+- Restart Fiji.
 - Download the [ImageJ macro][semantic_ij_macro] from this GitHub repository.
-- Open the macro in Fiji (File > Open...)
+- Open the macro in Fiji (File > Open...).
 - Change the `PATH` to the directory containing the folder with the segmentations, e.g. `PATH = "/Users/myuser/Documents/DeepBact/EColi/train/";`.
 - Change the `input_folder` with the name of the folder that contains the segmentations, e.g. `input_folder = "target/";`.
 - Click on Run > Run (or `Ctrl + r`).
