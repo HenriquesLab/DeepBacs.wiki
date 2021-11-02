@@ -93,7 +93,7 @@ Once the images have been annotated for instance or binary segmentation, the sem
 - Change the `input_folder` with the name of the folder that contains the segmentations, e.g. `input_folder = "target/";`.
 - Click on Run > Run (or `Ctrl + r`).
 
-The macro will create a new folder with the name specified in `new_folder_seg`. The pixel in the new images will have value 0, 1 and 2 for the background, cell body and cell boundary respectively.
+The macro will create a new folder with the name specified in `new_folder_seg`. The pixels in the new images will have value 0, 1 and 2 for the background, cell body and cell boundary respectively.
 
 # Datasets
 
@@ -189,6 +189,24 @@ To create the training dataset, 10 frames were extracted from each time-lapse ap
 
 <br>
 
+# From semantic segmentation to cell instances: post-processing of the multilabel U-Net outputs.
+
+Cell instances can be computed from the semantic segmentations using this [this ImageJ macro][watershed_ij_macro], which calls [MorpholibJ](https://imagej.net/plugins/morpholibj) plugin:
+
+- Open Fiji and install MorpholibJ from ImageJ update sites. Detailed instructions [here](https://imagej.net/plugins/morpholibj#installation).
+- Restart Fiji.
+- Download the [ImageJ macro][watershed_ij_macro] from this GitHub repository.
+- Open the macro in Fiji (File > Open...).
+- Change the `PATH` to the directory containing the folder with the segmentations, e.g. `PATH = "/Users/myuser/Documents/DeepBact/EColi/results/";`.
+- Change the `input_folder` with the name of the folder that contains the segmentations, e.g. `input_folder = "predictions/";`.
+- Click on Run > Run (or `Ctrl + r`).
+
+The macro will create a new folder with the name specified in `new_folder_seg`. Each cell in the image will be labelled with a unique pixel value.
+
+<p align="center">
+  <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Example_instances_from_semantic.png" width=800">
+</p>
+
 # Network training parameters
 
 Networks for _B. subtilis_ segmentation were trained using the following parameters: 
@@ -251,3 +269,4 @@ Note that CARE and pix2pix were not designed for the segmentation task. However,
   [CARE_link]: https://www.nature.com/articles/s41592-018-0216-7
   [pix2pix_link]: https://arxiv.org/abs/1611.07004
   [semantic_ij_macro]: https://github.com/HenriquesLab/DeepBacs/blob/main/ImageJ-macros/semantic_boundary_labels.ijm
+  [watershed_ij_macro]: https://github.com/HenriquesLab/DeepBacs/blob/main/ImageJ-macros/object_detection_watershed.ijm
