@@ -81,6 +81,19 @@ Input image format ground-truth data varies depending on the network used.
 
 Instance-labeled mask images can be created using [Fiji](https://fiji.sc/). This requires the segmented single-cell instances being present as ROIs in the ROI Manager. When e.g. annotating images manually using the "Custom ROI" tool, the selection can be added to the ROI Manager pressing "CNTR + t" or by pressing the "Add" button in the ROI Manager. When all ROIs are drawn, a ROI map can be created using the [LOCI plugin](https://eliceirilab.org/software/fiji-plugins/) (it can be downloaded via its Fiji download site). For this, call the "ROI Map" function via the command line, which creates an image with a unique gray value for each ROI. This is required by the networks to detect the single cell instances and map it to the input image.
 
+## Preparation of data for semantic segmentation of boundaries and cell bodies
+
+Once the images have been annotated for instance or binary segmentation, the semantic segmentation labels can be computed using [this ImageJ macro][semantic_ij_macro] which calls [MorpholibJ](https://imagej.net/plugins/morpholibj) plugin:
+
+- Open Fiji and install MorpholibJ from ImageJ update sites. Detailed instructions [here](https://imagej.net/plugins/morpholibj#installation)
+- Restart Fiji
+- Download the [ImageJ macro][semantic_ij_macro] from this GitHub repository.
+- Open the macro in Fiji (File > Open...)
+- Change the `PATH` to the directory containing the folder with the segmentations, e.g. `PATH = "/Users/myuser/Documents/DeepBact/EColi/train/";`.
+- Change the `input_folder` with the name of the folder that contains the segmentations, e.g. `input_folder = "target/";`.
+- Click on Run > Run (or `Ctrl + r`).
+
+The macro will create a new folder with the name specified in `new_folder_seg`. The pixel in the new images will have value 0, 1 and 2 for the background, cell body and cell boundary respectively.
 
 # Datasets
 
@@ -237,3 +250,4 @@ Note that CARE and pix2pix were not designed for the segmentation task. However,
   [U-Net_link]: https://arxiv.org/abs/1505.04597
   [CARE_link]: https://www.nature.com/articles/s41592-018-0216-7
   [pix2pix_link]: https://arxiv.org/abs/1611.07004
+  [semantic_ij_macro]: https://github.com/HenriquesLab/DeepBacs/blob/main/ImageJ-macros/semantic_boundary_labels.ijm
