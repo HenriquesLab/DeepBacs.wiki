@@ -91,7 +91,7 @@ Networks for artificial labeling of _E. coli_ membranes were trained via the Zer
 **The ZeroCostDL4Mic notebooks used for artificial labeling in DeepBacs can be accessed here**<br>
 
 
-| Network | Link to example dataset and pretrained models | Direct link to notebook in Colab |
+| Network | Link to datasets and pretrained models | Direct link to notebook in Colab |
 |:-:|:-:|:-:|
-| CARE (2D) | [_E. coli_ nucleoid dynamics](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
-| Label-free prediction (fnet) 2D | [_E. coli_ membrane labeling](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_2D_ZeroCostDL4Mic.ipynb) |
+| CARE (2D) | [_E. coli_ membrane labeling](https://zenodo.org/record/5551123#.YYMEhBwxlqg) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| Label-free prediction (fnet) 2D | [_E. coli_ membrane labeling](https://zenodo.org/record/5551123#.YYMEhBwxlqg) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/fnet_2D_ZeroCostDL4Mic.ipynb) |
