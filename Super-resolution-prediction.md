@@ -76,6 +76,6 @@ CARE models for the prediction of SIM images of _E. coli_ and _S. aureus_ cells 
 
 ## Training in google colab
 
-| Network | Link to example dataset and pretrained models | Direct link to notebook in Colab |
+| Network | Link to datasets and pretrained models | Direct link to notebook in Colab |
 |:-:|:-:|:-:|
-| CARE (2D) | [_E. coli_](https://zenodo.org/) and [_S. aureus_](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| CARE (2D) | [_E. coli_](https://zenodo.org/record/5551153#.YYME2xwxlqg) and [_S. aureus_](https://zenodo.org/record/5551141#.YYMFCRwxlqg) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
