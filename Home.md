@@ -55,10 +55,10 @@ All notebooks are implementations provided by the ZeroCostDL4Mic platform. Furth
 * [Christoph Spahn](https://twitter.com/miCHRIScopy)
 * [Romain F. Laine](https://twitter.com/LaineBioImaging)
 * [Pedro Matos Pereira](https://twitter.com/microbematos)
+* [Estibaliz Gómez de Mariscal](https://twitter.com/gomez_mariscal)
 * [Lucas von Chamier](https://twitter.com/ChamierLucas)
 * [Seamus Holden](https://twitter.com/seamus_holden)
 * Mia Conduit
-* [Estibaliz Gómez de Mariscal](https://twitter.com/gomez_mariscal)
 * [Mariana Gomes de Pinho](https://twitter.com/pinholab)
 * [Guillaume Jacquemet](https://twitter.com/guijacquemet)
 * [Mike Heilemann](https://orcid.org/0000-0002-9821-3578)
