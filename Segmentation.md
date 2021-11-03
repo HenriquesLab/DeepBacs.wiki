@@ -16,11 +16,11 @@ As microbial datasets are very diverse, they often require a separate image anal
 
 | Organism | Image type | Link to training and test dataset | Associated publication | 
 |:-:|:-:|:-:|:-:|
-|_S. aureus_ | Brightfield and Fluorescence | [here (data)][Zenodo_link_S.aureus] | unpublished |
-| _E. coli_ | Brightfield | [here (data)][Zenodo_link_E.coli_BF] | unpublished | 
-| _B. subtilis_ | Fluorescence | [here (data)][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling] |
-| _B. subtilis_ | Fluorescence - Multilabel dataset | [here (data and model)][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling] |
-| **Mixed dataset** | Fluorescence and brightfield | [here (data and model)][Zenodo_link_B.subtilis] | unpublished and [here][Link_FtsZ_treadmilling] |
+|_S. aureus_ | Brightfield and Fluorescence | [here (data)](https://zenodo.org/record/5550933#.YYMBMxwxlqg) | unpublished |
+| _E. coli_ | Brightfield | [here (data)](https://zenodo.org/record/5550935#.YYMBAxwxlqg) | unpublished | 
+| _B. subtilis_ | Fluorescence | [here (data)](https://zenodo.org/record/5550968#.YYMBgRwxlqg) | [here][Link_FtsZ_treadmilling] |
+| _B. subtilis_ | Fluorescence - Multilabel dataset | [here (data and model)](https://zenodo.org/record/5639253#.YYMAeBwxlqg) | [here][Link_FtsZ_treadmilling] |
+| **Mixed dataset** | Fluorescence and brightfield | [here (data and model)](https://zenodo.org/record/5551009#.YYMBthwxlqg) | unpublished and [here][Link_FtsZ_treadmilling] |
 
 <br>
 
