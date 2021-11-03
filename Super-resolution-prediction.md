@@ -69,13 +69,13 @@ CARE models for the prediction of SIM images of _E. coli_ and _S. aureus_ cells 
 
 | Organism  | Scaling | Network | Images (train/test) | Epochs | Steps | Image size      | Patch size (#/img) | Batch size | LR     | % Valid. | Augmentation   | Train time |
 | :---------: | :-------: | :-------: | :-------------------: | :------: | :-----: | :---------------: | :------------------: | :----------: | :------: | :--------: | :--------------: | :----------: |
-| E. coli   | 2x      | CARE    | 55/5 (link)         | 300    | 2500  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 6 h 6 min  |
-| S. aureus | 2x      | CARE    | 94/5 (link)         | 300    | 3000  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 7 h 23 min |
+| _E. coli_   | 2x      | CARE    | 55/5 (link)         | 300    | 2500  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 6 h 6 min  |
+| _S. aureus_ | 2x      | CARE    | 94/5 (link)         | 300    | 3000  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 7 h 23 min |
 
 <br>
 
 ## Training in google colab
 
-| Network | Link to example training and test dataset | Pretrained models | Direct link to notebook in Colab |
-|:-:|:-:|:-:|:-:|
-| CARE (2D) | [_E. coli_](https://zenodo.org/) and [_S. aureus_](https://zenodo.org/) | [_E. coli_ model](https://zenodo.org/) and [_S. aureus_ model](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| Network | Link to example dataset and pretrained models | Direct link to notebook in Colab |
+|:-:|:-:|:-:|
+| CARE (2D) | [_E. coli_](https://zenodo.org/) and [_S. aureus_](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
