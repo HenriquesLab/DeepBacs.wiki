@@ -16,11 +16,11 @@ As microbial datasets are very diverse, they often require a separate image anal
 
 | Organism | Image type | Link to training and test dataset | Associated publication | 
 |:-:|:-:|:-:|:-:|
-|_S. aureus_ | Brightfield and Fluorescence | [here][Zenodo_link_S.aureus] | unpublished |
-| _E. coli_ | Brightfield | [here][Zenodo_link_E.coli_BF] | unpublished | 
-| _B. subtilis_ | Fluorescence | [here][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling] |
-| _B. subtilis_ | Fluorescence - Multilabel dataset | [here][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling] |
-| **Mixed dataset** | Fluorescence and brightfield | [here][Zenodo_link_B.subtilis] | unpublished and [here][Link_FtsZ_treadmilling] |
+|_S. aureus_ | Brightfield and Fluorescence | [here (data)][Zenodo_link_S.aureus] | unpublished |
+| _E. coli_ | Brightfield | [here (data)][Zenodo_link_E.coli_BF] | unpublished | 
+| _B. subtilis_ | Fluorescence | [here (data)][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling] |
+| _B. subtilis_ | Fluorescence - Multilabel dataset | [here (data and model)][Zenodo_link_B.subtilis] | [here][Link_FtsZ_treadmilling] |
+| **Mixed dataset** | Fluorescence and brightfield | [here (data and model)][Zenodo_link_B.subtilis] | unpublished and [here][Link_FtsZ_treadmilling] |
 
 <br>
 
