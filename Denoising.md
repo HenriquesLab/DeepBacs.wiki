@@ -35,10 +35,6 @@ _E. coli_ strain CS01 carrying a chromosomal H-NS-mScarlet-I protein fusion (par
 </p>
 
 
-* The **training dataset** can be found here: 
-* The **pretrained model** can be found here:
-
-<br>
 
 ### Network training parameters
 
@@ -65,11 +61,7 @@ Cells were imaged at 1 frame/second with continuous exposure for 2 minutes at 1-
   <img src="https://github.com/HenriquesLab/DeepBugs/blob/main/wiki_files/Example_B.subtilis_VerCINI.png" width="800">
 </p>
 
-<br>
 
-* The **training dataset** can be found here: 
-
-<br>
 
 ### Network training:
 
@@ -87,7 +79,7 @@ Training was performed using the following parameters:
 
 | Network | Link to example training and test dataset | Pretrained models | Direct link to notebook in Colab |
 |:-:|:-:|:-:|:-:|
-| CARE (2D) | [_E. coli_ nucleoid dynamics](https://zenodo.org/) | [here](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
-| N2V (2D) | [_B. subtilis_ FtsZ dynamics](https://zenodo.org/) | - | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_2D_ZeroCostDL4Mic.ipynb) |
+| CARE (2D) | [_E. coli_ nucleoid dynamics](https://zenodo.org/) | [here](https://zenodo.org/record/5551057#.YYMCtRwxlqg) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/CARE_2D_ZeroCostDL4Mic.ipynb) |
+| N2V (2D) | [_B. subtilis_ FtsZ dynamics](https://zenodo.org/record/5551135#.YYMDZRwxlqg) | - | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/Noise2Void_2D_ZeroCostDL4Mic.ipynb) |
 
 **LINKS STILL HAVE TO BE ADDED**
