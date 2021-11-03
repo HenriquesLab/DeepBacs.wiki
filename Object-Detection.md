@@ -107,10 +107,9 @@ YOLOv2 networks for antibiotic profiling of _E. coli_ cells were trained using t
 
 ## Training YOLOv2 in google colab
 
-| Network | Link to example training and test dataset | Pretrained models | Direct link to notebook in Colab |
-|:-:|:-:|:-:|:-:|
-| YOLOv2 | [Growth stage prediction](https://zenodo.org/) and [Antibiotic Phenotyping](https://zenodo.org/) | [Growth stage prediction](https://zenodo.org/) and [Antibiotic Phenotyping](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/YOLOv2_ZeroCostDL4Mic.ipynb) |
+| Network | Link to example dataset and pretrained models | Direct link to notebook in Colab |
+|:-:|:-:|:-:|
+| YOLOv2 | [Growth stage prediction](https://zenodo.org/) and [Antibiotic Phenotyping](https://zenodo.org/) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HenriquesLab/ZeroCostDL4Mic/blob/master/Colab_notebooks/YOLOv2_ZeroCostDL4Mic.ipynb) |
 
-**LINKS STILL HAVE TO BE ADDED**
 
 [link_agarose_pads]: https://dx.doi.org/10.3791/3145
