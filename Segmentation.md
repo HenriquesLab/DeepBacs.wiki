@@ -14,7 +14,7 @@ As microbial datasets are very diverse, they often require a separate image anal
 <br><br>**In DeepBacs, we provide the following datasets:**
 <br><br>
 
-| Organism | Image type | Link to training and test dataset | Associated publication | 
+| Organism | Image type | Link to datasets and pretrained models | Associated publication | 
 |:-:|:-:|:-:|:-:|
 |_S. aureus_ | Brightfield and Fluorescence | [here (data)](https://zenodo.org/record/5550933#.YYMBMxwxlqg) | unpublished |
 | _E. coli_ | Brightfield | [here (data)](https://zenodo.org/record/5550935#.YYMBAxwxlqg) | unpublished | 
