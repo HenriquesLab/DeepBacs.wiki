@@ -27,7 +27,7 @@ _Scale bars are 2 µm_
 
 ## Notebooks used in our work:
 
-All notebooks are implementations provided by the ZeroCostDL4Mic platform. Further documentation can be found on the [ZeroCostDL4Mic wiki](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki))
+All notebooks are implementations provided by the ZeroCostDL4Mic platform. Further documentation can be found on the [ZeroCostDL4Mic wiki](https://github.com/HenriquesLab/ZeroCostDL4Mic/wiki)
 
 
 | Network | Paper(s) | Task | Link to DeepBac example training and test dataset | Direct link to notebook in Colab |
