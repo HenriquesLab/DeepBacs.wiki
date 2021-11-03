@@ -69,8 +69,8 @@ CARE models for the prediction of SIM images of _E. coli_ and _S. aureus_ cells 
 
 | Organism  | Scaling | Network | Images (train/test) | Epochs | Steps | Image size      | Patch size (#/img) | Batch size | LR     | % Valid. | Augmentation   | Train time |
 | :---------: | :-------: | :-------: | :-------------------: | :------: | :-----: | :---------------: | :------------------: | :----------: | :------: | :--------: | :--------------: | :----------: |
-| _E. coli_   | 2x      | CARE    | 55/5 (link)         | 300    | 2500  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 6 h 6 min  |
-| _S. aureus_ | 2x      | CARE    | 94/5 (link)         | 300    | 3000  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 7 h 23 min |
+| _E. coli_   | 2x      | CARE    | 55/5 | 300    | 2500  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 6 h 6 min  |
+| _S. aureus_ | 2x      | CARE    | 94/5 | 300    | 3000  | 1024 x 1024 px² | 80 x 80 px² (100)  | 8          | 0.0004 | 10       | 4x (flip/rot.) | 7 h 23 min |
 
 <br>
 
