@@ -8,7 +8,4 @@
 * [Artificial labeling](https://github.com/HenriquesLab/DeepBugs/wiki/Artificial-Labeling)
 * [Prediction of super-resolution images](https://github.com/HenriquesLab/DeepBugs/wiki/Super-resolution-prediction)
 
-**Further info**
-
 * [Links to datasets and models](https://github.com/HenriquesLab/DeepBacs/wiki/Links-to-datasets-and-models)
-* Training Parameters
