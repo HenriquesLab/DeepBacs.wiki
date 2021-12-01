@@ -65,19 +65,17 @@ All notebooks are implementations provided by the ZeroCostDL4Mic platform. Furth
 * [Ricardo Henriques](https://twitter.com/HenriquesLab)
 
 
-### You can find our preprint here ## add preprint link here ##
+### You can find our preprint here [https://doi.org/10.1101/2021.11.03.467152](https://doi.org/10.1101/2021.11.03.467152)
 
 ```bibtex
 @article{cspahn2021,
   title={DeepBacs: Bacterial image analysis using open-source deep learning approaches},
   author={Spahn, Christoph and Laine, Romain F. and Matos Pereira, Pedro and von Chamier, Lucas and Conduit, Mia and G{\'o}mez-de-Mariscal, Estibaliz and Gomes de Pinho, Mariana and Jacquemet, Guillaume and Holden, S{\'{e}}amus and Heilemann, Mike and Henriques, Ricardo},
-  journal={ },
-  year={},
-  volume={},
-  number={},
-  pages={},
-  URL = {},
-  doi = {}
+  journal={bioRxiv},
+  year={2021},
+  doi = {10.1101/2021.11.03.467152},
+  publisher = {Cold Spring Harbor Laboratory},
+  URL = {https://www.biorxiv.org/content/early/2021/11/03/2021.11.03.467152}
 }
 ```
 
