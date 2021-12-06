@@ -245,7 +245,7 @@ In addition to the separate datasets, we also trained a StarDist model on a pool
 
 <br>
 
-## Links to the notebooks
+# Links to the notebooks
 
 **The ZeroCostDL4Mic notebooks used for segmentation in DeepBacs can be accessed here**<br>
 
