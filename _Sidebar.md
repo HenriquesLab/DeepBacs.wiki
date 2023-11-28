@@ -9,3 +9,5 @@
 * [Prediction of super-resolution images](https://github.com/HenriquesLab/DeepBugs/wiki/Super-resolution-prediction)
 
 * [Links to datasets and models](https://github.com/HenriquesLab/DeepBacs/wiki/Links-to-datasets-and-models)
+
+* [How to contribute](https://github.com/HenriquesLab/DeepBugs/wiki/How-to-contribute)
